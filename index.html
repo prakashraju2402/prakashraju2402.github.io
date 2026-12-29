@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prakashraju P, DevOps portfolio</title>
+<meta name="claude:search" content="Portfolio of Prakashraju P, a configuration analyst moving into DevOps. Shows projects as delivery pipelines, plus skills, work history, certification and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--ink:#14213d;--mute:#4d5b78;--line:#c9d3e6;--acc:#1f5fbf;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a2e;--ink:#e8eefa;--mute:#a9b7d3;--line:#2c3b5c;--acc:#7fb0ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a2e;--ink:#e8eefa;--mute:#a9b7d3;--line:#2c3b5c;--acc:#7fb0ff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:40px 20px}
+h1{font-size:clamp(2.2rem,9vw,4rem);line-height:1.05;margin:0 0 12px}
+h2{margin:56px 0 16px;padding-top:16px;border-top:3px solid var(--ink);font-size:1.4rem}
+h3{margin:28px 0 8px;font-size:1.1rem}
+p{margin:8px 0}a{color:var(--acc)}small,.m{color:var(--mute)}
+ol{list-style:none;margin:12px 0;padding:0}
+ol li{position:relative;padding:0 0 12px 26px}
+ol li:before{content:"";position:absolute;left:0;top:7px;width:11px;height:11px;border:2px solid var(--acc);border-radius:50%;background:var(--bg)}
+ol li:not(:last-child):after{content:"";position:absolute;left:5px;top:19px;bottom:-6px;width:1px;background:var(--line)}
+dl{margin:0}dt{font-weight:700;margin-top:14px}dd{margin:0;color:var(--mute)}
+</style></head><body><main>
+<h1>Prakashraju P</h1>
+<p><b>Configuration Analyst moving into DevOps</b></p>
+<p>I test and troubleshoot releases at work, and I’ve built three AWS projects that take code from a GitHub push to a running application.</p>
+<p><a href="mailto:prakashraju2402@gmail.com">Email me</a> &nbsp; <a href="https://www.linkedin.com/in/prakash-raju-480768248" target="_blank" rel="noopener">View LinkedIn</a></p>
+
+<h2>Projects</h2>
+<h3>React app delivery with Jenkins</h3>
+<ol><li>Jenkins multibranch pipeline on EC2 picks up the dev or master branch</li><li>Docker image goes to a public repository for dev, a private one for master</li><li>Master deploys to an EC2 server over SSH with Docker Compose health checks</li><li>Uptime Kuma sends email alerts on downtime; access is limited by IP</li></ol>
+<small>Jenkins, Docker, Docker Compose, Bash, AWS EC2, Docker Hub, Uptime Kuma</small>
+<h3>Brain Tasks app on AWS CodePipeline</h3>
+<ol><li>A GitHub push starts CodePipeline</li><li>CodeBuild builds the image and pushes it to ECR</li><li>kubectl deploys 2 replicas to EKS behind a Network Load Balancer</li><li>Build and deploy logs collect in CloudWatch</li></ol>
+<small>CodePipeline, CodeBuild, ECR, EKS, Docker, Nginx, eksctl</small>
+<h3>Trendify on Amazon EKS</h3>
+<ol><li>Terraform provisions the AWS infrastructure</li><li>A GitHub webhook triggers Jenkins to build and push the image</li><li>The app deploys to EKS behind a Load Balancer</li><li>Prometheus and Grafana dashboards monitor the cluster</li></ol>
+<small>Jenkins, Terraform, Docker, Kubernetes, Nginx, Prometheus, Grafana</small>
+<h3>Other work</h3>
+<p>Text summarization with a pre-trained NLP model, and a crop yield dashboard for India (IBM).</p>
+
+<h2>Skills</h2>
+<dl><dt>Cloud and systems</dt><dd>AWS (EC2, EKS, ECR, VPC, CloudWatch), Linux, Bash, networking</dd>
+<dt>Delivery and containers</dt><dd>Git, GitHub, Jenkins, CodePipeline, CodeBuild, Docker, Kubernetes, microservices</dd>
+<dt>Infrastructure and monitoring</dt><dd>Terraform, CloudFormation, Ansible, Prometheus, Grafana, Uptime Kuma</dd>
+<dt>Testing and process</dt><dd>SQL validation, Selenium (basic), Python (beginner), JIRA, Agile</dd></dl>
+
+<h2>Experience</h2>
+<p><b>Configuration Analyst, Wipro Technologies</b><br><span class="m">Coimbatore, June 2023 to present</span></p>
+<p>I run unit, integration and regression tests after changes, check data with SQL, trace failures through audit logs, and keep release notes and checklists up to date.</p>
+
+<h2>Certification and education</h2>
+<p><b>DevOps Program, GUVI (HCL GUVI)</b><br><span class="m">15 modules with hands-on practice</span></p>
+<p><b>B.E. in Computer Science and Engineering</b><br><span class="m">KGISL Institute of Technology, Coimbatore, 2023</span></p>
+</main></body></html>
